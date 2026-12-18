@@ -4,7 +4,7 @@ find_package(PluginManager)
 #set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -E")
 #set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -E")
 
-find_package(Boost COMPONENTS serialization filesystem system thread)
+find_package(Boost COMPONENTS serialization filesystem thread)
 
 rock_library(envire_types
     SOURCES
@@ -46,7 +46,6 @@ rock_library(envire_types
     DEPS_PLAIN
         Boost_FILESYSTEM
         Boost_SERIALIZATION
-        Boost_SYSTEM
         Boost_THREAD
 )
 
